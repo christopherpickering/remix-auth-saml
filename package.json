@@ -31,7 +31,7 @@
   ],
   "peerDependencies": {
     "@remix-run/server-runtime": "^1.0.0 || ^2.0.0",
-    "remix-auth": "^3.0.0"
+    "remix-auth": "^3.7.0"
   },
   "devDependencies": {
     "@remix-run/server-runtime": "^2.0.0",
