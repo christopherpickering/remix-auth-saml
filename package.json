@@ -42,6 +42,6 @@
     "typescript": "^5.0.0"
   },
   "dependencies": {
-    "samlify": "^2.8.10"
+    "samlify": "^2.15.1"
   }
 }
